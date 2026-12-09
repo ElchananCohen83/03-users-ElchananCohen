@@ -1,0 +1,9 @@
+    1  git branch --show-current
+    2  python3 -u site/server.py
+    3  bash site/install_access.sh
+    4  python3 -u site/server.py
+    5  git add .
+    6  git diff --cached --stat
+    7  git commit -m "03-users"
+    8  git switch -c 03-users-ElchananCohen-is-a-starv
+    9  history > journal/03-users-history.txt
